@@ -1,20 +1,20 @@
 {
-  "name": "godrandom",
-  "package": "GodRandom",
-  "version": "1.0.0",
-  "title": "مكتبة godrandom — مكتبة GodRandom للغة APL للغة APL",
-  "description": "مكتبة GodRandom للغة APL. كلمات عربية للغة APL تلف حزمة GodRandom.",
-  "entry": "godrandom_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "GodRandom"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "godrandom"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-godrandom"
+ "name": "godrandom",
+ "package": "GodRandom",
+ "version": "1.0.0",
+ "title": "مكتبة godrandom للغة APL",
+ "description": "مكتبة GodRandom للغة APL. كلمات عربية للغة APL تلف حزمة GodRandom.",
+ "entry": "godrandom_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "GodRandom"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "godrandom"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-godrandom"
 }
