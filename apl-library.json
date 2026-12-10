@@ -3,7 +3,7 @@
  "package": "GodRandom",
  "version": "1.0.0",
  "title": "مكتبة godrandom للغة APL",
- "description": "مكتبة GodRandom للغة APL. كلمات عربية للغة APL تلف حزمة GodRandom.",
+ "description": "توليد قيم عشوائية بسيطة بأسماء عربية: النصوص العشوائية ومعلومات الواجهة.",
  "entry": "godrandom_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
